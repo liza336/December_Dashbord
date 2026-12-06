@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>December | Little by Little</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <header>
+            <p>MY LITTLE CORNER ✿</p>
+            <h1>December 2026</h1>
+            <p>A little progress, every day.</p>
+        </header>
+
+        <section class="welcome">
+            <h2>Hello, December!</h2>
+            <p>This month, we're learning, creating and discovering.</p>
+        </section>
+
+        <section class="activities">
+
+            <div class="activity-card coding">
+                <h3>01. Coding</h3>
+                <p>Build something new.</p>
+            </div>
+
+            <div class="activity-card discovery">
+                <h3>02. Discover</h3>
+                <p>Learn something fascinating.</p>
+            </div>
+
+            <div class="activity-card sketching">
+                <h3>03. Sketch</h3>
+                <p>Create something beautiful.</p>
+            </div>
+
+        </section>
+
+<section class="daily-tracker">
+
+    <div class="section-heading">
+        <div>
+            <p class="small-label">YOUR DAILY THREE</p>
+            <h2>Today's little wins</h2>
+        </div>
+
+        <span id="progress-text">0 of 3 completed</span>
+    </div>
+
+    <div class="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div class="task-list">
+
+        <label class="task">
+            <input type="checkbox" id="coding-check">
+            <span class="task-icon">💻</span>
+            <span>
+                <strong>Coding</strong>
+                <small>Learn or build something</small>
+            </span>
+        </label>
+
+        <label class="task">
+            <input type="checkbox" id="discovery-check">
+            <span class="task-icon">🌍</span>
+            <span>
+                <strong>Discover</strong>
+                <small>Watch or learn a random fact</small>
+            </span>
+        </label>
+
+        <label class="task">
+            <input type="checkbox" id="sketch-check">
+            <span class="task-icon">✏️</span>
+            <span>
+                <strong>Sketch</strong>
+                <small>Draw something for fun</small>
+            </span>
+        </label>
+
+    </div>
+
+    <p id="daily-message">
+        Every little step counts. Start wherever you like.
+    </p>
+
+</section>
+
+<!-- DECEMBER CALENDAR -->
+
+<section class="calendar-section">
+
+    <div class="calendar-heading">
+        <p class="small-label">YOUR MONTH AT A GLANCE</p>
+        <h2>December moments</h2>
+        <p>A collection of little things you did.</p>
+    </div>
+
+    <div class="calendar">
+
+        <div class="calendar-top">
+            <button id="prev-month" disabled>‹</button>
+            <h3 id="month-name">December 2026</h3>
+            <button id="next-month" disabled>›</button>
+        </div>
+
+        <div class="calendar-grid" id="calendar-grid">
+
+            <div class="weekday">MON</div>
+            <div class="weekday">TUE</div>
+            <div class="weekday">WED</div>
+            <div class="weekday">THU</div>
+            <div class="weekday">FRI</div>
+            <div class="weekday">SAT</div>
+            <div class="weekday">SUN</div>
+
+        </div>
+
+    </div>
+
+    <!-- SELECTED DATE DETAILS -->
+
+    <div class="date-details" id="date-details">
+
+        <p class="small-label">YOUR SELECTED DAY</p>
+
+        <h3 id="selected-date">December 6, 2026</h3>
+
+        <p id="selected-message">
+            Select a date to explore your progress.
+        </p>
+
+        <div class="date-progress" id="date-progress">
+            Choose a date on the calendar.
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DISCOVERY CORNER -->
+
+<section class="discovery-section">
+
+    <div class="discovery-heading">
+        <p class="small-label">FEED YOUR CURIOSITY</p>
+        <h2>The Discovery Corner 🌍</h2>
+        <p>One new thing to learn every day.</p>
+    </div>
+
+    <div class="discovery-card">
+
+        <span class="discovery-tag">TODAY'S EXPLORATION</span>
+
+        <h3 id="discovery-title">
+            Why do we dream?
+        </h3>
+
+        <p id="discovery-description">
+            Explore the mysterious world of dreams and the science behind them.
+        </p>
+
+        <div class="discovery-question">
+            <strong>Something to investigate:</strong>
+            <p id="discovery-question">
+                What happens in your brain while you're dreaming?
+            </p>
+        </div>
+
+        <button id="fact-button">
+            Reveal a random fact ✨
+        </button>
+
+        <p id="random-fact"></p>
+
+        <button id="watched-button">
+            Mark today's discovery as watched ✓
+        </button>
+
+        <p id="watched-message"></p>
+
+    </div>
+
+</section>
+
+<!-- SKETCHBOOK CORNER -->
+<section class="sketch-section">
+    <div class="sketch-heading">
+        <p class="small-label">A LITTLE CREATIVE SPACE</p>
+        <h2>The Sketchbook Corner ✏️</h2>
+        <p>No pressure. Just pick up a pencil and explore.</p>
+    </div>
+
+    <div class="sketch-card">
+        <span class="sketch-tag">TODAY'S DRAWING IDEA</span>
+
+        <h3 id="sketch-prompt">Draw your favourite cup or mug.</h3>
+
+        <p id="sketch-description">
+            Pay attention to its shape, handle and little details.
+        </p>
+
+        <button id="new-prompt-button">
+            Give me another idea ✨
+        </button>
+    </div>
+
+    <div class="sketch-notes">
+        <h3>My little drawing notes</h3>
+        <p>What did you draw today?</p>
+
+        <textarea
+            id="sketch-notes-input"
+            placeholder="Today I tried drawing..."
+            rows="4"
+        ></textarea>
+
+        <button id="save-sketch-note">Save my note</button>
+
+        <p id="sketch-save-message"></p>
+    </div>
+</section>
+
+<!-- MONTHLY MEMORIES -->
+<section class="memories-section">
+
+    <div class="memories-heading">
+        <p class="small-label">LOOK HOW FAR YOU'VE COME</p>
+        <h2>December Memories ✨</h2>
+        <p>A little collection of everything you explored.</p>
+    </div>
+
+    <div class="memories-grid">
+
+        <div class="memory-card coding-memory">
+            <span>💻</span>
+            <h3 id="coding-days">0</h3>
+            <p>Coding days</p>
+        </div>
+
+        <div class="memory-card discovery-memory">
+            <span>🌍</span>
+            <h3 id="discovery-days">0</h3>
+            <p>Discoveries watched</p>
+        </div>
+
+        <div class="memory-card sketch-memory">
+            <span>✏️</span>
+            <h3 id="sketch-days">0</h3>
+            <p>Sketching days</p>
+        </div>
+
+    </div>
+
+    <div class="monthly-progress-card">
+        <p class="small-label">YOUR DECEMBER JOURNEY</p>
+
+        <div class="monthly-progress-heading">
+            <h3>Little by little</h3>
+            <span id="monthly-percentage">0%</span>
+        </div>
+
+        <div class="monthly-progress-track">
+            <div id="monthly-progress-bar"></div>
+        </div>
+
+        <p id="monthly-message">
+            Your December story is just beginning. 🌱
+        </p>
+    </div>
+
+</section>
+
+
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
